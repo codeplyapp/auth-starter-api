@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: auth-starter-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run seed && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGIN
+        value: '*'
+      - key: TRUST_PROXY
+        value: 'true'
+      - key: SEED_ADMIN_PASSWORD
+        value: DemoAdmin123
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true

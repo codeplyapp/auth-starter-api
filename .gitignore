@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database (buatan runtime)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Materi penjualan internal (jangan di-commit)
+LYNK_LISTING.md
+~$*
+
+# Log
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
